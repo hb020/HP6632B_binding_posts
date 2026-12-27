@@ -48,7 +48,7 @@ A "HP 66xxA 65xxA PSU Front Panel Binding Post Adapter" plate from [NearFarMedia
 
 I'd also recommend to look at [Barbouri's efforts](https://www.barbouri.com/2021/04/23/hewlett-packard-agilent-6632b-upgrade/) for his upgrade.
 
-You may want to combine this with the [option 760 relay board](https://github.com/hb020/HP6632B_relay_board).
+You may want to combine this with the [option 760 relay board](https://github.com/hb020/HP6632B_relay_board) and [custom firmware](https://github.com/hb020/HP663xB-HP66332A-stuff).
 
 License
 -------
